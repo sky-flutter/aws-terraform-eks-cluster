@@ -1,0 +1,1 @@
+aws sts assume-role --role-arn arn:aws:iam::235177919447:role/admin_role --role-session-name "RoleSession1" --profile default > assume-role-output.txt
